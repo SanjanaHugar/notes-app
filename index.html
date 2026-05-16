@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Personal Notes App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Login Section -->
+  <div class="login-container" id="loginPage">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Enter Username">
+    <input type="password" id="password" placeholder="Enter Password">
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- Notes App -->
+  <div class="app-container" id="notesApp">
+    <h1>Personal Notes App</h1>
+
+    <div class="profile">
+      <p>Welcome, <span id="userDisplay"></span></p>
+    </div>
+
+    <!-- Create Notes -->
+    <div class="note-form">
+      <input type="text" id="noteTitle" placeholder="Enter Note Title">
+      <textarea id="noteContent" placeholder="Write your note here..."></textarea>
+      <button onclick="addNote()">Save Note</button>
+    </div>
+
+    <!-- Search -->
+    <input type="text" id="searchInput" placeholder="Search notes..." onkeyup="searchNotes()">
+
+    <!-- Notes List -->
+    <div id="notesContainer"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
